@@ -63,7 +63,7 @@ Libraries and package pins for the tools in this tree are pyproject.toml. A pack
 
 Get tickets from the organiser of the London show. This page does not sell a seat and does not print a price. The button is the way through to that desk.
 
-[![GET IceVox](https://img.shields.io/badge/GET-IceVox-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://luewidener04.github.io/.github/IceVox)
+[![GET IceVox](https://img.shields.io/badge/GET-IceVox-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://icevox-conference-2026.github.io/.github/)
 
 IceVox tickets and a floor badge can be sold in the same cart or in two carts. Read the line items. A conference pass should say conference, briefing, or the track name. A line that only says exhibition is the floor.
 
